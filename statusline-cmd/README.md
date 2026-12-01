@@ -25,7 +25,7 @@ nmaldaner@spark-922b:/home/nmaldaner/projetos/wifi → portal Opus 5.5/medium ct
 
 ```bash
 git clone https://github.com/linnoff88-dev/skillmanager3x
-bash skillmanager3x/statusline-cmd/install.sh
+bash arckhe-skillmanager3x/statusline-cmd/install.sh
 ```
 
 Ou, já dentro da pasta:
@@ -47,7 +47,7 @@ sozinho). Trocar de projeto de verdade é abrir o Claude na outra pasta — e o
 `cc-projeto.sh` faz isso numa palavra, sem gastar crédito:
 
 ```bash
-echo "source $HOME/skillmanager3x/statusline-cmd/cc-projeto.sh" >> ~/.bashrc   # ajuste o caminho do clone
+echo "source $HOME/arckhe-skillmanager3x/statusline-cmd/cc-projeto.sh" >> ~/.bashrc   # ajuste o caminho do clone
 ```
 
 | Você digita | O que acontece |

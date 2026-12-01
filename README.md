@@ -1,8 +1,8 @@
 ï»¿# skillmanager3x
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="48" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="48" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>
 
 
@@ -260,7 +260,7 @@ Junto vêÂªm a funêÂ§êÂ£o **`cc <projeto>`** (entra na pasta do pr
 
 ```bash
 git clone https://github.com/linnoff88-dev/skillmanager3x
-bash skillmanager3x/statusline-cmd/install.sh
+bash arckhe-skillmanager3x/statusline-cmd/install.sh
 ```
 
 O instalador copia o script para `~/.claude/statusline-command.sh`, registra o bloco `statusLine` no `~/.claude/settings.json` **preservando o resto do arquivo** (com backup `.bak`) e mostra uma prêÂ©via. A barra aparece no prêÂ³ximo render ê¢â¬â nêÂ£o precisa reiniciar sessêÂ£o.
@@ -280,6 +280,6 @@ Ao editar uma skill, sincronize as duas versêÂµes.
 ---
 
 <div align="center">
-  <img src="capa/logo.svg" alt="Arckhé AI" height="32" />
-  <p><strong>Arckhé AI</strong></p>
+  <img src="capa/logo.svg" alt="ARCKHÉ AI" height="32" />
+  <p><strong>ARCKHÉ AI</strong></p>
 </div>

@@ -249,7 +249,7 @@ nmaldaner@spark-922b:~/projetos/wifi Opus 5/low ctx 10% 5h:24%→00:10 w:29%→1
 
 ```bash
 git clone https://github.com/linnoff88-dev/skillmanager3x
-bash skillmanager3x/statusline-cmd/install.sh
+bash arckhe-skillmanager3x/statusline-cmd/install.sh
 ```
 
 El instalador copia el script a `~/.claude/statusline-command.sh`, registra el bloque `statusLine` en `~/.claude/settings.json` **preservando el resto del archivo** (con respaldo `.bak`) y muestra una vista previa. La barra aparece en el próximo render — no hace falta reiniciar la sesión.
