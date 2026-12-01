@@ -24,7 +24,7 @@ nmaldaner@spark-922b:/home/nmaldaner/projetos/wifi → portal Opus 5.5/medium ct
 ## Instalar
 
 ```bash
-git clone https://github.com/linnoff88-dev/skillmanager3x
+git clone https://github.com/linnoff88-dev/arckhe-skillmanager3x
 bash arckhe-skillmanager3x/statusline-cmd/install.sh
 ```
 
