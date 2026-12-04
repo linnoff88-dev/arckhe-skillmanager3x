@@ -142,7 +142,7 @@
         <a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-skillmanager3x" target="_blank" rel="noopener">Ver en GitHub</a>
       </div>
     </div>
-    <figure><img src="../assets/../capa/capa.png" alt="skillmanager3x — skills de sesión: handoff que guarda, /clear y /prime"></figure>
+    <figure><img src="https://linnoff88-dev.github.io/arckhe-skillmanager3x/guia/" alt="skillmanager3x — skills de sesión: handoff que guarda, /clear y /prime"></figure>
   </div>
 </header>
 
@@ -155,7 +155,7 @@
   <span class="chip">Qué es</span>
   <h2>Una biblioteca de gestión de sesión — no un framework</h2>
   <p class="sub">No hay build, dependencias ni código ejecutable. Cada skill es una carpeta con un <code>SKILL.md</code> (markdown + frontmatter YAML) que Claude Code carga cuando dices uno de los gatillos.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="../assets/../capa/capa.png" alt="Handoff, /clear, /prime, statusline, memory-audit y barra de estado" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="https://linnoff88-dev.github.io/arckhe-skillmanager3x/guia/" alt="Handoff, /clear, /prime, statusline, memory-audit y barra de estado" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g4">
     <div class="card"><h3>🤝 session-handoff</h3><p>Pasa la posta antes del <code>/clear</code> o del cambio de agente. Muestra en el chat <b>y guarda</b> en <code>handoffs/history/&lt;UTC&gt;.md</code> + <code>handoffs/latest.md</code>, con la próxima acción exacta, verificación real y revisión de secretos.</p></div>
     <div class="card"><h3>🔎 prime</h3><p>El par del handoff: al inicio de la sesión lee <code>CLAUDE.md</code>/<code>AGENTS.md</code>, <code>context/</code>, <code>tasks/</code> y <code>handoffs/latest.md</code> y devuelve un briefing corto. Solo lee; no retoma deploys ni envíos por su cuenta.</p></div>
@@ -201,7 +201,7 @@
   <div class="card" style="margin-top:18px;border-color:var(--amb)"><h3>⚠️ Existen dos session-handoff: revisa cuál tienes</h3>
     <div class="grid g2" style="margin-top:10px">
       <div><p><b>Versión antigua (solo chat)</b>, la que este repositorio traía hasta oct/2026 y que circula en otros kits: muestra el resumen en la conversación y no guarda nada. Al dar <code>/clear</code>, el resumen se va junto, a menos que lo copies a mano, y <code>/prime</code> no encuentra qué leer.</p></div>
-      <div><p><b>Versión actual (guarda en archivo)</b>, la que está ahora en <code>skill/pt</code> y <code>skill/en</code>, igual a la del kit <a href="https://github.com/linnoff88-dev/agente-claude-codex" target="_blank" rel="noopener">agente-claude-codex</a> 1.5.2: muestra en el chat <b>y</b> guarda en <code>handoffs/</code> mediante el script <code>handoff-grava.py</code>, con <code>latest.md</code> como índice de los trabajos abiertos (el mismo formato que lee el hook de Ejecución Larga); crea la carpeta si el proyecto solo tiene <code>CLAUDE.md</code>.</p></div>
+      <div><p><b>Versión actual (guarda en archivo)</b>, la que está ahora en <code>skill/pt</code> y <code>skill/en</code>, igual a la del kit <a href="https://github.com/linnoff88-dev/arckhe-agente-claude-codex" target="_blank" rel="noopener">agente-claude-codex</a> 1.5.2: muestra en el chat <b>y</b> guarda en <code>handoffs/</code> mediante el script <code>handoff-grava.py</code>, con <code>latest.md</code> como índice de los trabajos abiertos (el mismo formato que lee el hook de Ejecución Larga); crea la carpeta si el proyecto solo tiene <code>CLAUDE.md</code>.</p></div>
     </div>
     <pre><span class="c"># 0 = versión solo chat; 1 o más = guarda en handoffs/</span>
 <span class="k">grep</span> -c <span class="s">"handoffs/history"</span> ~/.claude/skills/session-handoff/SKILL.md
@@ -210,7 +210,7 @@
 <span class="k">cp</span> -r skill/pt/session-handoff skill/pt/prime ~/.claude/skills/</pre>
   </div>
   <div class="card" style="margin-top:18px;border-color:var(--amb)"><h3>⏳ Para trabajo de horas: Ejecución Larga</h3><p>Este ciclo es la base del proyecto <a href="https://linnoff88-dev.github.io/arckhe-skillmanager3x/guia/es/#troca" target="_blank" rel="noopener">Ejecución Larga</a>, el método para agentes que trabajan horas o días (<code>/goal</code>, archivos de estado, límites y criterio de listo). Allí está el hook que mide el contexto y guarda el handoff solo en <b>~70%</b> y <b>~85%</b> y justo después de una compactación, mientras el caché aún está caliente; tú solo das <code>/clear</code> y <code>/prime</code>. También están la investigación detrás de las franjas de contexto y el <code>recall</code> para buscar en todo lo que ya se ha dicho.</p>
-    <div class="cta" style="margin-top:12px"><a class="btn" href="https://linnoff88-dev.github.io/arckhe-skillmanager3x/guia/es/" target="_blank" rel="noopener">Abrir la guía Ejecución Larga</a><a class="btn ghost" href="https://github.com/linnoff88-dev/execucao-longa" target="_blank" rel="noopener">linnoff88-dev/execucao-longa</a></div></div>
+    <div class="cta" style="margin-top:12px"><a class="btn" href="https://linnoff88-dev.github.io/arckhe-skillmanager3x/guia/es/" target="_blank" rel="noopener">Abrir la guía Ejecución Larga</a><a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-execucao-longa" target="_blank" rel="noopener">linnoff88-dev/execucao-longa</a></div></div>
 </div></section>
 
 <section id="pre"><div class="wrap">

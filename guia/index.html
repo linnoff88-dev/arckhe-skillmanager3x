@@ -155,7 +155,7 @@
   <span class="chip">O que é</span>
   <h2>Uma biblioteca de gestêo de sessêo — nêo um framework</h2>
   <p class="sub">Nêo há build, dependências nem código executável. Cada skill é uma pasta com um <code>SKILL.md</code> (markdown + frontmatter YAML) que o Claude Code carrega quando você fala um dos gatilhos.</p>
-  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="assets/../capa/capa.png" alt="Handoff, /clear, /prime, statusline, memory-audit e barra de status" loading="lazy" style="width:100%;display:block"></figure>
+  <figure style="margin:0 0 26px;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000"><img src="https://linnoff88-dev.github.io/arckhe-skillmanager3x/guia/" alt="Handoff, /clear, /prime, statusline, memory-audit e barra de status" loading="lazy" style="width:100%;display:block"></figure>
   <div class="grid g4">
     <div class="card"><h3>🤝 session-handoff</h3><p>Passa o bastêo antes do <code>/clear</code> ou da troca de agente. Mostra no chat <b>e grava</b> em <code>handoffs/history/&lt;UTC&gt;.md</code> + <code>handoffs/latest.md</code>, com próxima açêo exata, verificaçêo real e checagem de segredos.</p></div>
     <div class="card"><h3>🔎 prime</h3><p>O par do handoff: no início da sessêo lê <code>CLAUDE.md</code>/<code>AGENTS.md</code>, <code>context/</code>, <code>tasks/</code> e <code>handoffs/latest.md</code> e devolve um briefing curto. Só lê; nêo retoma deploy nem envio sozinho.</p></div>
@@ -201,7 +201,7 @@
   <div class="card" style="margin-top:18px;border-color:var(--amb)"><h3>⚠️ Existem duas session-handoff: confira qual você tem</h3>
     <div class="grid g2" style="margin-top:10px">
       <div><p><b>Versêo antiga (só chat)</b>, a que este repositório trazia até out/2026 e que circula em outros kits: mostra o resumo na conversa e nêo grava nada. Ao dar <code>/clear</code>, o resumo vai embora junto, a menos que você copie à mêo, e o <code>/prime</code> nêo encontra o que ler.</p></div>
-      <div><p><b>Versêo atual (grava em arquivo)</b>, a que está agora em <code>skill/pt</code> e <code>skill/en</code>, igual à do kit <a href="https://github.com/linnoff88-dev/agente-claude-codex" target="_blank" rel="noopener">agente-claude-codex</a> 1.5.2: mostra no chat <b>e</b> grava em <code>handoffs/</code> pelo script <code>handoff-grava.py</code>, com o <code>latest.md</code> como índice dos trabalhos abertos (o mesmo formato que o hook do Execuçêo Longa lê); cria a pasta se o projeto só tiver <code>CLAUDE.md</code>.</p></div>
+      <div><p><b>Versêo atual (grava em arquivo)</b>, a que está agora em <code>skill/pt</code> e <code>skill/en</code>, igual à do kit <a href="https://github.com/linnoff88-dev/arckhe-agente-claude-codex" target="_blank" rel="noopener">agente-claude-codex</a> 1.5.2: mostra no chat <b>e</b> grava em <code>handoffs/</code> pelo script <code>handoff-grava.py</code>, com o <code>latest.md</code> como índice dos trabalhos abertos (o mesmo formato que o hook do Execuçêo Longa lê); cria a pasta se o projeto só tiver <code>CLAUDE.md</code>.</p></div>
     </div>
     <pre><span class="c"># 0 = versêo só chat; 1 ou mais = grava em handoffs/</span>
 <span class="k">grep</span> -c <span class="s">"handoffs/history"</span> ~/.claude/skills/session-handoff/SKILL.md
@@ -210,7 +210,7 @@
 <span class="k">cp</span> -r skill/pt/session-handoff skill/pt/prime ~/.claude/skills/</pre>
   </div>
   <div class="card" style="margin-top:18px;border-color:var(--amb)"><h3>⏳ Para trabalho de horas: Execuçêo Longa</h3><p>Este ciclo é a base do projeto <a href="https://linnoff88-dev.github.io/arckhe-skillmanager3x/guia/#troca" target="_blank" rel="noopener">Execuçêo Longa</a>, o método para agentes que trabalham horas ou dias (<code>/goal</code>, arquivos de estado, tetos e critério de pronto). Lá está o hook que mede o contexto e grava o handoff sozinho em <b>~70%</b> e <b>~85%</b> e logo depois de uma compactaçêo, enquanto o cache ainda está quente; você só dá <code>/clear</code> e <code>/prime</code>. Também estêo a pesquisa por trás das faixas de contexto e o <code>recall</code> para buscar em tudo o que já foi dito.</p>
-    <div class="cta" style="margin-top:12px"><a class="btn" href="https://linnoff88-dev.github.io/arckhe-skillmanager3x/guia/" target="_blank" rel="noopener">Abrir o guia Execuçêo Longa</a><a class="btn ghost" href="https://github.com/linnoff88-dev/execucao-longa" target="_blank" rel="noopener">linnoff88-dev/execucao-longa</a></div></div>
+    <div class="cta" style="margin-top:12px"><a class="btn" href="https://linnoff88-dev.github.io/arckhe-skillmanager3x/guia/" target="_blank" rel="noopener">Abrir o guia Execuçêo Longa</a><a class="btn ghost" href="https://github.com/linnoff88-dev/arckhe-execucao-longa" target="_blank" rel="noopener">linnoff88-dev/execucao-longa</a></div></div>
 </div></section>
 
 <section id="pre"><div class="wrap">
